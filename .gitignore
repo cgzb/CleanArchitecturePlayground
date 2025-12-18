@@ -39,3 +39,35 @@
 
 # debug information files
 *.dwo
+
+# CMake build directory
+build/
+cmake-build-*/
+out/
+
+# Coverage reports
+coverage/
+coverage_report/
+*.gcov
+*.gcda
+*.gcno
+*.info
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# CMake cache
+CMakeCache.txt
+CMakeFiles/
+compile_commands.json
+CTestTestfile.cmake
+_deps/
+
+# Testing
+Testing/
+googletest-*/
